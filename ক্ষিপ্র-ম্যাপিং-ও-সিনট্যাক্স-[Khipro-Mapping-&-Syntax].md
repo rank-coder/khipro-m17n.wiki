@@ -92,7 +92,7 @@
 | nj | ঞ্জ | baenjon→ব্যাঞ্জন |
 | njh | ঞ্ঝ | |
 | gg, jnff | জ্ঞ | bigg→বিজ্ঞ |
-| ggg | গ্গ | dugga→দুগ্গা |
+| ggg | গ্গ | duggga→দুগ্গা |
 | ttf, tftf | ট্ট | ottf→অট্ট |
 | ddf, dfdf | ড্ড | addfa→আড্ডা |
 | sfk | ষ্ক | |
