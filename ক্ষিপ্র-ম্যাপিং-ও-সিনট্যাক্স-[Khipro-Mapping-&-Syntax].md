@@ -54,9 +54,9 @@
 | jh | ঝ | |
 | nff | ঞ | |
 | tf | ট | |
-| thf | ঠ | |
+| tff অথবা tfh | ঠ | |
 | df | ড | |
-| dhf | ঢ | |
+| dff অথবা dfh | ঢ | |
 | nf | ণ | |
 | t | ত | |
 | th | থ | |
@@ -98,7 +98,7 @@
 | ddf, dfdf | ড্ড | addfa→আড্ডা |
 | sfk | ষ্ক | |
 | sftf | ষ্ট | |
-| sfthf | ষ্ঠ | |
+| sftff, sftfh | ষ্ঠ | |
 | sfn, sfnf | ষ্ণ | kqsfn→কৃষ্ণ, kqsfnf→কৃষ্ণ |
 | sfp | ষ্প | basfp→বাষ্প |
 | sfph | ষ্ফ | |
